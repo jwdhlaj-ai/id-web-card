@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>سارة أحمد · مصمم جرافيك</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #e8e4df;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+      line-height: 1.4;
+      color: #2d2d2d;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      width: 100%;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: row-reverse;
+      width: 630px;
+      height: 492px;
+      margin: 0 auto;
+      background: #1a1a2e;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+      animation: fadeInUp 0.65s cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+    }
+
+    .card-left {
+      flex: 0 0 45%;
+      display: flex;
+      flex-direction: column;
+      padding: 50px 40px;
+      background: #1a1a2e;
+      margin-right: 32px;
+    }
+
+    .card-right {
+      flex: 0 0 55%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .card-right img {
+      width: 314px;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.95);
+    }
+
+    .badge {
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: #e94560;
+      margin-bottom: 12px;
+    }
+
+    .name {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #ffffff;
+      margin-bottom: 0;
+    }
+
+    .divider {
+      width: 50px;
+      height: 3px;
+      background: linear-gradient(90deg, #e94560, #0f3460);
+      margin: 15px 0 18px 0;
+      border-radius: 2px;
+    }
+
+    .description {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #b8b8b8;
+      margin-bottom: 20px;
+    }
+
+    .buttons-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 6px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: #16213e;
+      border: 1px solid #0f3460;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      color: #eaeaea;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: translateX(6px);
+      background: #e94560;
+      border-color: #e94560;
+      box-shadow: 0 5px 20px rgba(233, 69, 96, 0.3);
+    }
+
+    .btn:active {
+      transform: translateX(3px);
+    }
+
+    .btn span {
+      line-height: 1;
+    }
+
+    .btn i {
+      font-size: 14px;
+      transition: transform 0.2s;
+    }
+
+    .btn:hover i {
+      transform: translateX(3px);
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .social-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #16213e;
+      color: #eaeaea;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      border: 1px solid #0f3460;
+    }
+
+    .social-icon:hover {
+      background: #e94560;
+      border-color: #e94560;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(233, 69, 96, 0.3);
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 40px 20px;
+      }
+
+      .card {
+        flex-direction: column;
+        height: auto;
+        border-radius: 20px;
+      }
+
+      .card-left {
+        flex: none;
+        width: 100%;
+        padding: 32px 28px;
+        margin-right: 0;
+      }
+
+      .card-right {
+        width: 100%;
+        flex: none;
+        height: auto;
+        min-height: 280px;
+      }
+
+      .card-right img {
+        width: 100%;
+        height: 100%;
+        min-height: 280px;
+        object-fit: cover;
+      }
+
+      .name {
+        font-size: 30px;
+      }
+
+      .buttons-stack {
+        gap: 10px;
+        margin-bottom: 22px;
+      }
+
+      .social-icons {
+        margin-top: 4px;
+        gap: 12px;
+      }
+
+      .btn {
+        padding: 12px 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .card-left {
+        padding: 28px 20px;
+      }
+
+      .name {
+        font-size: 28px;
+      }
+
+      .description {
+        font-size: 13px;
+      }
+
+      .btn {
+        font-size: 13px;
+        padding: 11px 14px;
+      }
+
+      .social-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    
+    <div class="card-left">
+      <div class="badge">مصمم جرافيك</div>
+      <h1 class="name">سارة أحمد</h1>
+      <div class="divider"></div>
+      <p class="description">
+        أحوّل الأفكار لمشاريع بصرية مميزة. شغوفة بالهوية البصرية والتصميم
+        الإبداعي. أحب أن أقدم حلول تصميمية تترك انطباعاً لا يُنسى.
+      </p>
+      
+      <div class="buttons-stack">
+        <button class="btn" aria-label="عرض الأعمال">
+          <span>عرض أعمالي</span>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+        <button class="btn" aria-label="تواصل معي">
+          <span>تواصل معي</span>
+          <i class="fas fa-envelope"></i>
+        </button>
+      </div>
+      
+      <div class="social-icons">
+        <a href="#" class="social-icon" aria-label="Behance" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-behance"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="Dribbble" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-dribbble"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+    
+    <div class="card-right">
+      <img 
+        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&h=1000&fit=crop&auto=format" 
+        alt="سارة أحمد portrait" 
+        loading="eager"
+      >
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const buttons = document.querySelectorAll('.btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert('يمكنك إضافة روابط حقيقية للصفحة');
+      });
+    });
+    const socialLinks = document.querySelectorAll('.social-icon');
+    socialLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert('يمكنك إضافة روابط حساباتك الاجتماعية');
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
